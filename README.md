@@ -72,7 +72,7 @@ Performed:
 3. Open the Jupyter Notebook.
 4. Run the notebook cells sequentially.
 
-Install dependencies:
+Install dependencies: 
 
 pip install pandas numpy matplotlib seaborn jupyter
 
